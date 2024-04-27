@@ -38,7 +38,16 @@ Cargo.: Administrador.
 
 
 # Adquisición de un sistema a medida
-Descripción...
+
+## Costos de Implementación
+
+La implementación de una aplicación móvil requiere una inversión inicial que cubra diversos aspectos críticos para su desarrollo, diseño, y funcionalidad. A continuación, detallamos los costos asociados a cada una de estas áreas críticas:
+
+**Diseño Gráfico y de Interfaz:** La experiencia del usuario es fundamental para el éxito de la aplicación. Por ello, es imprescindible contar con un diseñador especializado en UX/UI que se encargue de crear una interfaz atractiva y funcional. Este profesional se encargará de asegurar que la app no solo sea estéticamente agradable, sino también intuitiva y fácil de usar.
+
+**Arquitectura de Software:** La estabilidad y escalabilidad de la aplicación dependen de una arquitectura de software sólida. Un arquitecto de software con experiencia es crucial para diseñar la estructura subyacente de la app, garantizando su rendimiento y seguridad a largo plazo.
+
+**Desarrollo de Aplicaciones:** La implementación de las funcionalidades de la aplicación requiere de desarrolladores de software calificados, quienes traducirán los requisitos y diseños en una aplicación funcional. Este equipo se encargará de codificar, probar y depurar la app, asegurando su correcto funcionamiento en los dispositivos objetivo.
 
 
 # Alquiler mensual de S-ERP
