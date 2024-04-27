@@ -57,12 +57,17 @@ El paquete mensual incluye:
 * Sistema Web y App
 * Soporte 24 horas
 
+## Funcionalidades del sistema
+1. **Creación y personalización de empresa:** El sistema le permite personalizar su espacio de trabajo, modificar colores e imágenes.
+1. **:** El sistema le permite personalizar su espacio de trabajo, modificar colores e imágenes.
+
 ## Funcionalidades Adicionales (Sugerencias)
 
 1. **Notificaciones Push:** Usuarios recibirán notificaciones en tiempo real sobre actualizaciones relevantes.
 2. **Integración con Mapas:** Posibilidad de rastrear en tiempo real las activaciones del personal.
 3. **Chat Integrado:** Posibilidad de comunicación directa entre administradores y guardias.
 4. **Reportes Analíticos:** Los administradores pueden generar reportes analíticos para evaluar el rendimiento del negocio.
+
 
 
 
