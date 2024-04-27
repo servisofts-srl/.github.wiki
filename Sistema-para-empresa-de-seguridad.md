@@ -36,8 +36,9 @@ Cargo.: Administrador.
 
 - Alquiler mensual de S-ERP. 
 
-# Adquisición de un sistema a medida
 
+# Adquisición de un sistema a medida
+Descripción...
 
 
 # Alquiler mensual de S-ERP
