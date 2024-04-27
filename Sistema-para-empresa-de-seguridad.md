@@ -111,6 +111,7 @@ El paquete mensual incluye:
 3. **Chat Integrado:** Posibilidad de comunicación directa entre administradores y guardias.
 4. **Reportes Analíticos:** Los administradores pueden generar reportes analíticos para evaluar el rendimiento del negocio.
 5. **Creación de Notas y tareas:** Los usuarios pueden crear, editar y compartir notas y actividades con su equipo de trabajo.
+
 ![home](https://github.com/servisofts-srl/.github/assets/72888760/07257e6a-6cd3-443a-9422-9f598d149c34)
 
 
