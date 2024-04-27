@@ -42,7 +42,10 @@ Cargo.: Administrador.
 
 # Alquiler mensual de S-ERP
 S-ERP es un sistema de software que ayuda a operar todo su negocio, dando soporte a la automatización y los procesos en finanzas, recursos humanos, fabricación, cadena de suministro, servicios, etc.
+
 ![logo](https://github.com/servisofts-srl/.github/assets/72888760/5d6da3e8-3815-4d09-89de-ee762d3b4fce)
+
+Es importante destacar que, en este momento, el software SERP se encuentra en fase de desarrollo o en modo de prueba. Esto significa que estamos perfeccionando y afinando cada aspecto para garantizar que cumpla con los más altos estándares de calidad y funcionalidad.
 
 
 
