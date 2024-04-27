@@ -28,5 +28,13 @@ Cargo.: Administrador.
 
 # Bitácora de eventos.
 
+### 26-04-202 : Reunion inicial.
+
+21:30: Nos reunimos para recopilar los requerimientos del sistema, y agendamos que para el lunes a primera hora le enviaremos la cotización de 2 tipos:
+
+- Adquisición de un sistema a medida.
+
+- Alquiler mensual de S-ERP. 
+
 
  
