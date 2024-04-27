@@ -59,7 +59,8 @@ El paquete mensual incluye:
 
 ## Funcionalidades del sistema
 1. **Creación y personalización de empresa:** El sistema le permite personalizar su espacio de trabajo, modificar colores e imágenes.
-1. **:** El sistema le permite personalizar su espacio de trabajo, modificar colores e imágenes.
+2. **:Registro de usuarios** Administradores como usuarios podrán crear su perfil. Administradores asignan Roles y permisos a los usuarios registrados.
+3. **Registro de ingreso y salidas de movilidades:** El sistema le permite registrar los ingresos y salidas de motorizados autorizados.
 
 ## Funcionalidades Adicionales (Sugerencias)
 
