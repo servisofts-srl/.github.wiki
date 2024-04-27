@@ -49,6 +49,28 @@ La implementación de una aplicación móvil requiere una inversión inicial que
 
 **Desarrollo de Aplicaciones:** La implementación de las funcionalidades de la aplicación requiere de desarrolladores de software calificados, quienes traducirán los requisitos y diseños en una aplicación funcional. Este equipo se encargará de codificar, probar y depurar la app, asegurando su correcto funcionamiento en los dispositivos objetivo.
 
+Cada uno de estos componentes es vital para el éxito de la aplicación, y su correcta implementación garantizará una base sólida para su lanzamiento y operación continua. Es importante considerar estos costos en la planificación financiera del proyecto para asegurar una implementación exitosa y sin contratiempos.
+
+### Tiempos y Costos
+
+|Servicio|Tiempo|Precio|
+|--------|------|------|
+|Diseño Gráfico|3 Meses|$1.500,00|
+|Arquitectura de Software|3 Meses|$3.500,00|
+|Desarrollo app|4 Mes|$4.000,00|
+
+## Forma de pago
+
+|Cuota|Fecha|Descripcion|monto|estado|
+|-----|-----|-----------|-----|------|
+|1| ../../.... |Inicial|$2.000,00|⚠️|
+|2| ../+1/.... |Pago 1|$2.000,00|⚠️|
+|3| ../+1/.... |Pago 2|$2.000,00|⚠️|
+|4| ../+1/.... |Pago 3|$2.000,00|⚠️|
+|5| ../+1/.... |Pago Final|$2.000,00|⚠️|
+
+Tiempo estimado 3 a 4 meses de SOPORTE GRATUITO como garantía.
+
 
 # Alquiler mensual de S-ERP
 S-ERP es un sistema de software que ayuda a operar todo su negocio, dando soporte a la automatización y los procesos en finanzas, recursos humanos, fabricación, cadena de suministro, servicios, etc.
