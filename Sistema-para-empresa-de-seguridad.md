@@ -59,16 +59,21 @@ El paquete mensual incluye:
 
 ## Funcionalidades del sistema
 1. **Registro de usuarios:** Administradores como usuarios podrán crear su perfil. Administradores asignan Roles y permisos a los usuarios registrados.
+![registro](https://github.com/servisofts-srl/.github/assets/72888760/9c05d59d-2854-4018-a4a3-a69dc9fb23b0)
+
 2. **Login:** Autenticación de usuario (correo y contraseña) verificación de identidad de usuario, para la seguridad de datos.
+![login](https://github.com/servisofts-srl/.github/assets/72888760/1d5aa51d-a893-4532-bcf7-1d426b643f19)
+
 3. **Creación y personalización de empresa:** El sistema le permite personalizar su espacio de trabajo, modificar colores e imágenes.
 4. **Registro de ingreso y salidas de movilidades:** El sistema le permite registrar los ingresos y salidas de motorizados autorizados.
 
-## Funcionalidades Adicionales (Sugerencias)
+## Funcionalidades Adicionales
 
 1. **Notificaciones Push:** Usuarios recibirán notificaciones en tiempo real sobre actualizaciones relevantes.
 2. **Integración con Mapas:** Posibilidad de rastrear en tiempo real las activaciones del personal.
 3. **Chat Integrado:** Posibilidad de comunicación directa entre administradores y guardias.
 4. **Reportes Analíticos:** Los administradores pueden generar reportes analíticos para evaluar el rendimiento del negocio.
+5. **Creación de Notas y tareas:** Los usuarios pueden crear, editar y compartir notas y actividades con su equipo de trabajo.
 
 
 
