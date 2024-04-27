@@ -36,5 +36,14 @@ Cargo.: Administrador.
 
 - Alquiler mensual de S-ERP. 
 
+# Adquisición de un sistema a medida
+
+
+
+# Alquiler mensual de S-ERP
+S-ERP es un sistema de software que ayuda a operar todo su negocio, dando soporte a la automatización y los procesos en finanzas, recursos humanos, fabricación, cadena de suministro, servicios, etc.
+
+
+
 
  
