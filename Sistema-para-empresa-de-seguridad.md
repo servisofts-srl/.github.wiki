@@ -50,6 +50,11 @@ Es importante destacar que, en este momento, el software SERP se encuentra en fa
 Nuestra propuesta para esta modalidad de servicio es un pago mensual de:
 ## 1000 Bs.
 
+El paquete mensual incluye:
+* Costo de servidores
+* Sistema Web y App
+* Soporte 24 horas
+
 
 
 
