@@ -26,9 +26,9 @@ Cargo.: Administrador.
 
 
 
-# Bitácora de eventos.
+# Bitácora de eventos
 
-### 26-04-202 : Reunion inicial.
+### 26-04-202 : Reunión inicial.
 
 21:30: Nos reunimos para recopilar los requerimientos del sistema, y agendamos que para el lunes a primera hora le enviaremos la cotización de 2 tipos:
 
