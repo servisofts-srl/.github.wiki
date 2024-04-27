@@ -48,7 +48,9 @@ S-ERP es un sistema de software que ayuda a operar todo su negocio, dando soport
 Es importante destacar que, en este momento, el software SERP se encuentra en fase de desarrollo o en modo de prueba. Esto significa que estamos perfeccionando y afinando cada aspecto para garantizar que cumpla con los más altos estándares de calidad y funcionalidad.
 
 Nuestra propuesta para esta modalidad de servicio es un pago mensual de:
-## 1000 Bs.
+|Costo mensual|T
+|---------|
+|1000 Bs.|
 
 El paquete mensual incluye:
 * Costo de servidores
