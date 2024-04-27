@@ -36,6 +36,18 @@ Cargo.: Administrador.
 
 - Alquiler mensual de S-ERP. 
 
+# Introducción
+
+Uno de los requisitos para primordiales para el buen manejo de una empresa es la organización de su información, es por esto la que prioridad en este caso es mantener el control de acceso del personal y automotriz a diferentes zonas de la empresa. 
+
+Servisofts Srl. es una empresa experimentada en el manejo y organización de la información en tiempo real. Por esto mismo proponemos una moderna solución de sistema integrado para gestion de guardias.
+
+El sistema es una APP que cualquier podrá descargar desde su celular. La app cuenta con registro de personal y registro automotriz, llevando un control en linea de lo que pasa en la empresa. Ademas los administradores de la app podran ver la asistencia desde sus propias aplicaciones y controlar a sus mismos guardias, para ofrecer un mayor control al cliente.
+
+Ofrecemos dos opciones. Compra del producto o alquiler mensual de S-ERP.
+
+La compra del producto se refiere a un desarrollo a medida, la empresa Servisofts se encarga del desarrollo y entrega funcionando e instalado el sistema.
+
 
 # Adquisición de un sistema a medida
 
