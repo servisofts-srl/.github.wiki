@@ -67,7 +67,7 @@ Cada uno de estos componentes es vital para el éxito de la aplicación, y su co
 
 |Servicio|Tiempo|Precio|
 |--------|------|------|
-|Diseño Gráfico|3 Meses|$1.500,00|
+|Diseño Gráfico|3 Meses|$500,00|
 |Arquitectura de Software|3 Meses|$3.500,00|
 |Desarrollo app|4 Mes|$4.000,00|
 
