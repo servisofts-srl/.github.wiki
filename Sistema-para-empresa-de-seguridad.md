@@ -75,11 +75,10 @@ Cada uno de estos componentes es vital para el éxito de la aplicación, y su co
 
 |Cuota|Fecha|Descripcion|monto|estado|
 |-----|-----|-----------|-----|------|
-|1| ../../.... |Inicial|$2.000,00|⚠️|
-|2| ../+1/.... |Pago 1|$2.000,00|⚠️|
-|3| ../+1/.... |Pago 2|$2.000,00|⚠️|
-|4| ../+1/.... |Pago 3|$2.000,00|⚠️|
-|5| ../+1/.... |Pago Final|$2.000,00|⚠️|
+|1| ../../.... |Inicial|$1.000,00|⚠️|
+|2| ../+1/.... |Pago 1|$1.000,00|⚠️|
+|3| ../+1/.... |Pago 2|$1.000,00|⚠️|
+|4| ../+1/.... |Final|$1.000,00|⚠️|
 
 Tiempo estimado 3 a 4 meses de SOPORTE GRATUITO como garantía.
 
