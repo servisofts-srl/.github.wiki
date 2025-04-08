@@ -1,36 +1,36 @@
 
 🧾 Funcionalidades Detectadas del Mockup
 
-    Autenticación:
+Autenticación:
 
-        Registro
+    Registro
 
-        Inicio de sesión
+    Inicio de sesión
 
-    Pantalla principal del usuario (dashboard):
+Pantalla principal del usuario (dashboard):
 
-        Visualización de datos del usuario
+    Visualización de datos del usuario
 
-        Generación de QR estático (sin monto)
+    Generación de QR estático (sin monto)
 
-        Generación de QR dinámico (con monto)
+    Generación de QR dinámico (con monto)
 
-        Detalle de transacciones
+    Detalle de transacciones
 
-        Cierre de caja
+    Cierre de caja
 
-    QR Estático/Dinámico:
+QR Estático/Dinámico:
 
-        Muestra de imagen QR
+    Muestra de imagen QR
 
-        En dinámico: formulario para monto, botón generar
+    En dinámico: formulario para monto, botón generar
 
-    Detalle de transacciones:
+Detalle de transacciones:
 
-        Lista con detalles, montos y usuario
+    Lista con detalles, montos y usuario
 
-    Cierre de caja:
+Cierre de caja:
 
-        Monto total
+    Monto total
 
-        Confirmación de cierre
+    Confirmación de cierre
