@@ -28,6 +28,11 @@
 
 ## Codigo
 
+Entregamos todo el codigo fuente a Prodipa para que puedan resolver sus propios problemas y continuar con el proyecto.
 
+## Tiempos
 
-Tres meses 
+El tiempo de duracion del proyecto sera de Tres meses entregado en las tiendas en produccion. 
+
+## Costo
+
