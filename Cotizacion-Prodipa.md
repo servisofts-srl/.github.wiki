@@ -34,7 +34,11 @@ El codigo sera entregado con las instruncciones de instalacion en [Github](https
 
 ## Tiempos
 
+
 El tiempo de duracion del proyecto sera de Tres meses entregado en las tiendas en produccion. 
 
 ## Costo
 
+
+
+[Servisofts Srl.](https://servisofts.com)
