@@ -1,7 +1,7 @@
 🧾 Funcionalidades Detectadas del Mockup
 
 - Registro
-- Inicio de sesión
+- Inicio de sesión (Google)
 - Pantalla principal del usuario (dashboard):
 - Visualización de datos del usuario
 - Generación de QR estático (sin monto)
@@ -17,22 +17,17 @@
 ## Tono Obscuro
 ![image](https://github.com/user-attachments/assets/3c575925-5a1d-4945-981b-856bac6979ed)
 
+# Apis
+
+`Prodipa` debera entregar el documento con todos los EndPoints antes de iniciar el proyecto.
+
+## Tiendas
+
+- App Store (Ios)
+- Android Store 
+
+## Codigo
 
 
-Autenticación:
 
-QR Estático/Dinámico:
-
-Muestra de imagen QR
-
-En dinámico: formulario para monto, botón generar
-
-Detalle de transacciones:
-
-Lista con detalles, montos y usuario
-
-Cierre de caja:
-
-Monto total
-
-Confirmación de cierre
+Tres meses 
