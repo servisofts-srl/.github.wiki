@@ -34,11 +34,18 @@ El codigo sera entregado con las instruncciones de instalacion en [Github](https
 
 ## Tiempos
 
+- Semana 1-4: Análisis y diseño.
+- Semana 5-8: Desarrollo de la fase 1.
+- Semana 9-12: Subida a las tiendas.
 
-El tiempo de duracion del proyecto sera de Tres meses entregado en las tiendas en produccion. 
+## Costo de desarrollo
 
-## Costo
-
+|Descripción|Monto|Estado|Fecha Pago|
+|-|-|-|-|
+|Inicio de proyecto|$ 1,000.00|⚠️ Pendiente||
+|Etapa 1 |$ 1,000.00|⚠️ Pendiente||
+|Pago final|$ 1,000.00|⚠️ Pendiente||
+|**COSTO TOTAL**|**$3,000.00**|||
 
 
 [Servisofts Srl.](https://servisofts.com)
