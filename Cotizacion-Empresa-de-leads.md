@@ -140,3 +140,27 @@ Total estimado | ~9 semanas
 </li>
 <li data-start="3968" data-end="4010" class="">
 <p data-start="3970" data-end="4010" class="">Soporte premium con mejoras: a convenir.</p></li></ul>
+
+
+PAGINA DEL INSTRUCTOR
+
+![Screenshot from 2025-05-05 23-46-29](https://github.com/user-attachments/assets/a631a92a-c3d6-404b-8d85-9509186c4e82)
+
+
+
+
+PAGINA DEL OPERADOR
+
+![Screenshot from 2025-05-05 23-46-54](https://github.com/user-attachments/assets/32b46fa0-6e50-4e28-8622-902f439bad20)
+![Screenshot from 2025-05-05 23-47-56](https://github.com/user-attachments/assets/fb9c4d3d-ea76-4e52-9e4e-4e23c0bdb12c)
+![Screenshot from 2025-05-05 23-48-12](https://github.com/user-attachments/assets/42bb19df-cf80-436f-8d66-6f9c55f883ae)
+![Screenshot from 2025-05-05 23-48-24](https://github.com/user-attachments/assets/a6e4fd0b-f76b-474b-813d-aada3d2fe3c4)
+
+PAGINA DE LOS PRODUCTOS
+
+![Screenshot from 2025-05-05 23-49-00](https://github.com/user-attachments/assets/c1afe4c3-f858-471b-bd53-87e2a0fc60e6)
+
+PAGINA DE DESCRIPCION DE CADA PRODUCTO
+
+![Screenshot from 2025-05-05 23-49-24](https://github.com/user-attachments/assets/4e27d0fd-916c-427d-a307-668807d42f7e)
+
