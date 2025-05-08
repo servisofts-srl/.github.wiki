@@ -153,8 +153,7 @@ Duración total: **16 semanas**
 
 PAGINA DEL INSTRUCTOR
 
-
-
+![Screenshot from 2025-05-05 23-46-29](https://github.com/user-attachments/assets/b0e358e0-d1af-479b-a122-87688a6681b9)
 
 
 PAGINA DEL OPERADOR
