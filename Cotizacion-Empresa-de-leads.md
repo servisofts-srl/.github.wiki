@@ -49,7 +49,7 @@
 <p data-start="1402" data-end="1447" class="">Visualización de leads asignados o generales.</p>
 </li>
 <li data-start="1448" data-end="1495" class="">
-<p data-start="1450" data-end="1495" class="">Botón para llamada directa a través de GoIBS.</p>
+<p data-start="1450" data-end="1495" class="">Botón para llamada directa a través de VoIP..</p>
 </li>
 <li data-start="1496" data-end="1561" class="">
 <p data-start="1498" data-end="1561" class="">Registro automático de la llamada: duración, estado, grabación.</p>
@@ -114,7 +114,7 @@ Duración total: **16 semanas**
 |------|-----------|----------|
 | 1 | Análisis técnico y diseño | 2 semanas |
 | 2 | Módulo web principal (dashboard + gestión) | 4 semanas |
-| 3 | Integración con Goibs | 4 semanas |
+| 3 | Integración con VoIP | 4 semanas |
 | 4 | Puesta en marcha | 3 semanas |
 | 5 | Pruebas finales, ajustes y capacitación | 3 semanas |
 
