@@ -1,4 +1,4 @@
-<img src="https://github.com/user-attachments/assets/d6c4fcef-af85-4e03-a797-9eeef0278cfb" alt="Descripción"  height=" 500" width="1500"/> 
+<img src="https://github.com/user-attachments/assets/d6c4fcef-af85-4e03-a797-9eeef0278cfb" alt="Descripción"  height=" 400" width="1000"/> 
 
 # Cotizacion para lourenco
 <h3 data-start="261" data-end="342" class=""><strong data-start="265" data-end="342">COTIZACIÓN FORMAL DE DESARROLLO DE SISTEMA DE GESTIÓN DE LEADS Y LLAMADAS</strong></h3>
