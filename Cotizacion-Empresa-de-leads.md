@@ -3,7 +3,7 @@
 # Cotizacion CRM
 <h3 data-start="261" data-end="342" class=""><strong data-start="265" data-end="342">COTIZACIÓN FORMAL DE DESARROLLO DE SISTEMA DE GESTIÓN DE LEADS Y LLAMADAS</strong></h3>
 <p data-start="344" data-end="519" class=""><strong data-start="344" data-end="356">Cliente:</strong>Leonardo laurenco<br data-start="377" data-end="380">
-<strong data-start="380" data-end="390">Fecha:</strong> 05 de mayo de 2025<br data-start="409" data-end="412">
+<strong data-start="380" data-end="390">Fecha:</strong> 09 de mayo de 2025<br data-start="409" data-end="412">
 <strong data-start="412" data-end="442">Vigencia de la cotización:</strong> 30 días<br data-start="450" data-end="453">
 <strong data-start="453" data-end="481">Propuesta elaborada por:</strong> Servisfots Srl.</p>
 <hr data-start="521" data-end="524" class="">
