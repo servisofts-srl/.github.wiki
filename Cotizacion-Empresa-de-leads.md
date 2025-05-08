@@ -108,21 +108,18 @@
 <h3 data-start="2470" data-end="2507" class=""><strong data-start="2474" data-end="2507">Tiempo Estimado de Desarrollo</strong></h3>
 <div class="_tableContainer_16hzy_1"><div tabindex="-1" class="_tableWrapper_16hzy_14 group flex w-fit flex-col-reverse">
 Etapa | Duración Estimada
-Duración total: **20 semanas**
+Duración total: **16 semanas**
 
 | Fase | Actividad | Duración |
 |------|-----------|----------|
 | 1 | Análisis técnico y diseño | 2 semanas |
 | 2 | Módulo web principal (dashboard + gestión) | 4 semanas |
 | 3 | Integración con Goibs | 4 semanas |
-| 4 | SMS + edición de datos | 3 semanas |
+| 4 | Puesta en marcha | 3 semanas |
 | 5 | Pruebas finales, ajustes y capacitación | 3 semanas |
 
 
-<div class="sticky end-(--thread-content-margin) h-0 self-end select-none"><div class="absolute end-0 flex items-end"><span class="" data-state="closed"><button class="bg-token-bg-primary hover:bg-token-bg-tertiary text-token-text-secondary my-1 rounded-sm p-1 transition-opacity group-[:not(:hover):not(:focus-within)]:pointer-events-none group-[:not(:hover):not(:focus-within)]:opacity-0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="icon-md-heavy"><path fill-rule="evenodd" clip-rule="evenodd" d="M7 5C7 3.34315 8.34315 2 10 2H19C20.6569 2 22 3.34315 22 5V14C22 15.6569 20.6569 17 19 17H17V19C17 20.6569 15.6569 22 14 22H5C3.34315 22 2 20.6569 2 19V10C2 8.34315 3.34315 7 5 7H7V5ZM9 7H14C15.6569 7 17 8.34315 17 10V15H19C19.5523 15 20 14.5523 20 14V5C20 4.44772 19.5523 4 19 4H10C9.44772 4 9 4.44772 9 5V7ZM5 9C4.44772 9 4 9.44772 4 10V19C4 19.5523 4.44772 20 5 20H14C14.5523 20 15 19.5523 15 19V10C15 9.44772 14.5523 9 14 9H5Z" fill="currentColor"></path></svg></button></span></div></div></div></div>
-<blockquote data-start="3493" data-end="3645">
-<p data-start="3495" data-end="3645" class=""><em data-start="3495" data-end="3645">No incluye costos de servicios externos como hosting, dominios, ni la licencia o integración técnica específica de GoIBS si requiere pago adicional.</em></p>
-</blockquote>
+
 <hr data-start="3647" data-end="3650" class="">
 <h3 data-start="3652" data-end="3679" class=""><strong data-start="3656" data-end="3679">Condiciones de Pago</strong></h3>
 <ul data-start="3681" data-end="3831">
@@ -145,7 +142,7 @@ Duración total: **20 semanas**
 <h3 data-start="3838" data-end="3880" class=""><strong data-start="3842" data-end="3880">SOPORTE Y SERVIDORES</strong></h3>
 <ul data-start="3882" data-end="4010">
 <li data-start="3882" data-end="3967" class="">
-<p data-start="3884" data-end="3967" class="">los primeros 2 meses se dara soporte tecnico gratuito</p>
+<p data-start="3884" data-end="3967" class="">Los primeros 2 meses se dara soporte tecnico gratuito</p>
 </li>
 <li data-start="3882" data-end="3967" class="">
 <p data-start="3884" data-end="3967" class="">Al iniciar el 3er mes soporte mensual medium: $300 USD (corrección de bugs, respaldo, soporte técnico).</p>
@@ -156,17 +153,17 @@ Duración total: **20 semanas**
 
 PAGINA DEL INSTRUCTOR
 
-![Screenshot from 2025-05-05 23-46-29](https://github.com/user-attachments/assets/a631a92a-c3d6-404b-8d85-9509186c4e82)
 
 
 
 
 PAGINA DEL OPERADOR
 
-![Screenshot from 2025-05-05 23-46-54](https://github.com/user-attachments/assets/32b46fa0-6e50-4e28-8622-902f439bad20)
-![Screenshot from 2025-05-05 23-47-56](https://github.com/user-attachments/assets/fb9c4d3d-ea76-4e52-9e4e-4e23c0bdb12c)
-![Screenshot from 2025-05-05 23-48-12](https://github.com/user-attachments/assets/42bb19df-cf80-436f-8d66-6f9c55f883ae)
-![Screenshot from 2025-05-05 23-48-24](https://github.com/user-attachments/assets/a6e4fd0b-f76b-474b-813d-aada3d2fe3c4)
+<img src="https://github.com/user-attachments/assets/668d4ee9-b83b-4a95-b9e6-35155c84cdeb" alt="Descripción"  height=" 400" width="1000"/> 
+
+<img src="https://github.com/user-attachments/assets/49ee64e4-6ffa-406e-8d1c-6cc44117929c" alt="Descripción"  height=" 400" width="1000"/> 
+
+
 
 PAGINA DE LOS PRODUCTOS
 
