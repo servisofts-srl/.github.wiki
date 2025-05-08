@@ -1,6 +1,6 @@
 <img src="https://github.com/user-attachments/assets/d6c4fcef-af85-4e03-a797-9eeef0278cfb" alt="Descripción"  height=" 400" width="1000"/> 
 
-# Cotizacion para lourenco
+# Cotizacion CRM
 <h3 data-start="261" data-end="342" class=""><strong data-start="265" data-end="342">COTIZACIÓN FORMAL DE DESARROLLO DE SISTEMA DE GESTIÓN DE LEADS Y LLAMADAS</strong></h3>
 <p data-start="344" data-end="519" class=""><strong data-start="344" data-end="356">Cliente:</strong>Leonardo laurenco<br data-start="377" data-end="380">
 <strong data-start="380" data-end="390">Fecha:</strong> 05 de mayo de 2025<br data-start="409" data-end="412">
