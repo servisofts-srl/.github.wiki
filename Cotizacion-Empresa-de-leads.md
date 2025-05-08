@@ -86,19 +86,19 @@
 <h3 data-start="2055" data-end="2085" class=""><strong data-start="2059" data-end="2085">Tecnologías Propuestas</strong></h3>
 <ul data-start="2087" data-end="2463">
 <li data-start="2087" data-end="2122" class="">
-<p data-start="2089" data-end="2122" class=""><strong data-start="2089" data-end="2102">Frontend:</strong> ReactJS / Next.js</p>
+<p data-start="2089" data-end="2122" class=""><strong data-start="2089" data-end="2102">Frontend:</strong> ReactJS </p>
 </li>
 <li data-start="2123" data-end="2166" class="">
-<p data-start="2125" data-end="2166" class=""><strong data-start="2125" data-end="2137">Backend:</strong> Node.js + Express / NestJS</p>
+<p data-start="2125" data-end="2166" class=""><strong data-start="2125" data-end="2137">Backend:</strong>Java </p>
 </li>
 <li data-start="2167" data-end="2200" class="">
 <p data-start="2169" data-end="2200" class=""><strong data-start="2169" data-end="2187">Base de datos:</strong> PostgreSQL</p>
 </li>
 <li data-start="2201" data-end="2272" class="">
-<p data-start="2203" data-end="2272" class=""><strong data-start="2203" data-end="2212">VoIP:</strong> Integración con GoIBS (según disponibilidad de API o SDK)</p>
+<p data-start="2203" data-end="2272" class=""><strong data-start="2203" data-end="2212">VoIP:</strong>Llamadas con VoIP</p>
 </li>
 <li data-start="2273" data-end="2362" class="">
-<p data-start="2275" data-end="2362" class=""><strong data-start="2275" data-end="2309">Almacenamiento de grabaciones:</strong> AWS S3 u otro servicio de almacenamiento escalable</p>
+<p data-start="2275" data-end="2362" class=""><strong data-start="2275" data-end="2309">Almacenamiento de grabaciones:</strong> Servidor Servisofts u otro servicio de almacenamiento escalable</p>
 </li>
 <li data-start="2363" data-end="2463" class="">
 <p data-start="2365" data-end="2463" class=""><strong data-start="2365" data-end="2390">Panel Administrativo:</strong> Dashboard personalizado con filtros, estadísticas y exportación de datos</p>
