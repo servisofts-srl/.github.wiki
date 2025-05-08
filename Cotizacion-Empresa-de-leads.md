@@ -1,9 +1,11 @@
+<img src="https://github.com/user-attachments/assets/d6c4fcef-af85-4e03-a797-9eeef0278cfb" alt="Descripción"  height=" 500" width="1500"/> 
+
 # Cotizacion para lourenco
 <h3 data-start="261" data-end="342" class=""><strong data-start="265" data-end="342">COTIZACIÓN FORMAL DE DESARROLLO DE SISTEMA DE GESTIÓN DE LEADS Y LLAMADAS</strong></h3>
 <p data-start="344" data-end="519" class=""><strong data-start="344" data-end="356">Cliente:</strong> [Nombre del Cliente]<br data-start="377" data-end="380">
 <strong data-start="380" data-end="390">Fecha:</strong> 05 de mayo de 2025<br data-start="409" data-end="412">
 <strong data-start="412" data-end="442">Vigencia de la cotización:</strong> 30 días<br data-start="450" data-end="453">
-<strong data-start="453" data-end="481">Propuesta elaborada por:</strong> [Tu nombre o empresa de desarrollo]</p>
+<strong data-start="453" data-end="481">Propuesta elaborada por:</strong> Servisfots Srl.</p>
 <hr data-start="521" data-end="524" class="">
 <h3 data-start="526" data-end="566" class=""><strong data-start="530" data-end="566">Descripción General del Proyecto</strong></h3>
 <p data-start="568" data-end="716" class="">Sistema web orientado a la adquisición, gestión y contacto con leads generados por campañas publicitarias en redes sociales. El sistema contará con:</p>
@@ -125,7 +127,7 @@ Duración total: **20 semanas**
 <h3 data-start="3652" data-end="3679" class=""><strong data-start="3656" data-end="3679">Condiciones de Pago</strong></h3>
 <ul data-start="3681" data-end="3831">
 <li data-start="3770" data-end="3831" class="">
-<p data-start="3772" data-end="3831" class="">El paga se debe hacer por adelantado y al tipo de cambio paralelo (Binance)</p>
+<p data-start="3772" data-end="3831" class="">El pago se debe hacer por adelantado y al tipo de cambio paralelo (Binance)</p>
 </li>
 <li data-start="3681" data-end="3720" class="">
 <p data-start="3683" data-end="3720" class="">Cuota inicial 1500$</p>
@@ -140,8 +142,11 @@ Duración total: **20 semanas**
 <p data-start="3772" data-end="3831" class="">Al iniciar el 4to mes 1500$</p>
 </li>
 <hr data-start="3833" data-end="3836" class="">
-<h3 data-start="3838" data-end="3880" class=""><strong data-start="3842" data-end="3880">Los primeros 2 meses se dara soporte gratuito</strong></h3>
+<h3 data-start="3838" data-end="3880" class=""><strong data-start="3842" data-end="3880">SOPORTE Y SERVIDORES</strong></h3>
 <ul data-start="3882" data-end="4010">
+<li data-start="3882" data-end="3967" class="">
+<p data-start="3884" data-end="3967" class="">los primeros 2 meses se dara soporte tecnico gratuito</p>
+</li>
 <li data-start="3882" data-end="3967" class="">
 <p data-start="3884" data-end="3967" class="">Al iniciar el 3er mes soporte mensual medium: $300 USD (corrección de bugs, respaldo, soporte técnico).</p>
 </li>
