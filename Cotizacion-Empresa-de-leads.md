@@ -142,10 +142,10 @@ Duración total: **16 semanas**
 <h3 data-start="3838" data-end="3880" class=""><strong data-start="3842" data-end="3880">SOPORTE Y SERVIDORES</strong></h3>
 <ul data-start="3882" data-end="4010">
 <li data-start="3882" data-end="3967" class="">
-<p data-start="3884" data-end="3967" class="">Los primeros 2 meses se dara soporte tecnico gratuito</p>
+<p data-start="3884" data-end="3967" class="">Los primeros 2 meses despues de la entrega se dara soporte tecnico gratuito mientras asienta el sistema.</p>
 </li>
 <li data-start="3882" data-end="3967" class="">
-<p data-start="3884" data-end="3967" class="">Al iniciar el 3er mes soporte mensual medium: $300 USD (corrección de bugs, respaldo, soporte técnico).</p>
+<p data-start="3884" data-end="3967" class="">Al iniciar el 3er mes soporte mensual medium: $300 USD (corrección de bugs, respaldo, soporte técnico, alquiler de servidores.).</p>
 </li>
 <li data-start="3968" data-end="4010" class="">
 <p data-start="3970" data-end="4010" class="">Soporte premium con mejoras: a convenir.</p></li></ul>
